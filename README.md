@@ -1,6 +1,6 @@
 ## Hi, I'm Suraj 
 
-You can find some of my work recorded here : [Click me!](https://portfolio-suraj-bhadauria.vercel.app/) 
+You can find some of my work here : [Click me!](https://portfolio-suraj-bhadauria.vercel.app/) 
 
 
 
